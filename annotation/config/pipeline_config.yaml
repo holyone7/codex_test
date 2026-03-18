@@ -1,0 +1,16 @@
+qc:
+  min_genes: 200
+  min_cells: 3
+  max_pct_mt: 20.0
+
+preprocessing:
+  target_sum: 10000
+  n_top_genes: 2000
+  n_pcs: 30
+  n_neighbors: 15
+  cluster_resolution: 0.6
+
+annotation:
+  cluster_key: leiden
+  min_score_gap: 0.05
+  top_ranked_genes: 10

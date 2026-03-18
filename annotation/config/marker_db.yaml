@@ -1,0 +1,27 @@
+B_cells:
+  positive: [MS4A1, CD79A, CD79B, CD74, HLA-DRA]
+  negative: [NKG7, LST1, S100A8]
+
+CD4_T_cells:
+  positive: [CD3D, CD3E, IL7R, LTB, MALAT1]
+  negative: [NKG7, MS4A1, LST1]
+
+CD8_T_cells:
+  positive: [CD3D, CD3E, CCL5, NKG7, TRAC]
+  negative: [MS4A1, LST1]
+
+NK_cells:
+  positive: [NKG7, GNLY, PRF1, CTSW, KLRD1]
+  negative: [MS4A1, CD79A]
+
+Monocytes:
+  positive: [LST1, FCN1, CTSS, TYMP, SAT1]
+  negative: [CD3D, MS4A1]
+
+Dendritic_cells:
+  positive: [FCER1A, CST3, HLA-DRA, CLEC10A]
+  negative: [NKG7, FCN1]
+
+Platelets:
+  positive: [PPBP, PF4, NRGN, SDPR]
+  negative: [PTPRC]
